@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CYBER•X — Giao Diện Của Tương Lai</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;900&family=Inter:wght@200;400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --neon-blue: #00f2ff;
+            --deep-black: #020202;
+            --dark-gray: #0a0a0a;
+            --text-gray: #888;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            background: var(--deep-black);
+            color: white;
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+        }
+
+        /* Thanh điều hướng mờ ảo (Glassmorphism) */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            padding: 30px 60px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            backdrop-filter: blur(15px);
+            z-index: 1000;
+            border-bottom: 1px solid rgba(0, 242, 255, 0.1);
+        }
+
+        .logo {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1.8rem;
+            font-weight: 900;
+            letter-spacing: 5px;
+            color: var(--neon-blue);
+            text-decoration: none;
+            text-shadow: 0 0 15px var(--neon-blue);
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            margin-left: 35px;
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            transition: 0.4s;
+            opacity: 0.7;
+        }
+
+        .nav-links a:hover {
+            opacity: 1;
+            color: var(--neon-blue);
+            text-shadow: 0 0 10px var(--neon-blue);
+        }
+
+        /* Phần Hero đầy ấn tượng */
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: radial-gradient(circle at center, #0d1a1f 0%, #000 100%);
+            padding-top: 80px;
+        }
+
+        .hero-tagline {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 0.9rem;
+            letter-spacing: 8px;
+            color: var(--neon-blue);
+            margin-bottom: 20px;
+            text-transform: uppercase;
+        }
+
+        .hero h1 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 6rem;
+            font-weight: 900;
+            letter-spacing: 20px;
+            margin: 0;
+            background: linear-gradient(to bottom, #fff 30%, var(--neon-blue));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero p {
+            max-width: 600px;
+            font-size: 1.1rem;
+            color: var(--text-gray);
+            line-height: 1.8;
+            margin-top: 30px;
+            font-weight: 200;
+        }
+
+        .cta-group {
+            margin-top: 50px;
+            display: flex;
+            gap: 20px;
+        }
+
+        .btn {
+            padding: 18px 45px;
+            text-decoration: none;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-size: 0.8rem;
+            font-weight: bold;
+            transition: 0.5s;
+        }
+
+        .btn-primary {
+            background: var(--neon-blue);
+            color: black;
+            box-shadow: 0 0 30px rgba(0, 242, 255, 0.3);
+        }
+
+        .btn-primary:hover {
+            box-shadow: 0 0 50px var(--neon-blue);
+            transform: scale(1.05);
+        }
+
+        /* Phần thông số kỹ thuật (Stats) */
+        .stats-bar {
+            width: 100%;
+            display: flex;
+            justify-content: space-around;
+            padding: 50px 0;
+            background: rgba(10, 10, 10, 0.8);
+            border-top: 1px solid #1a1a1a;
+            margin-top: -50px;
+        }
+
+        .stat-item h3 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 2rem;
+            color: white;
+        }
+
+        .stat-item p {
+            font-size: 0.7rem;
+            color: var(--neon-blue);
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            margin-top: 5px;
+        }
+
+        /* Hiệu ứng hạt bụi (Overlay) */
+        .overlay-grid {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background-image: linear-gradient(rgba(0, 242, 255, 0.03) 1px, transparent 1px),
+                              linear-gradient(90deg, rgba(0, 242, 255, 0.03) 1px, transparent 1px);
+            background-size: 50px 50px;
+            pointer-events: none;
+            z-index: 1;
+        }
+    </style>
+</head>
+<body>
+    <div class="overlay-grid"></div>
+
+    <nav>
+        <a href="index.html" class="logo">CYBER•X</a>
+        <div class="nav-links">
+            <a href="index.html">Trang chủ</a>
+            <a href="san pham.html">Sản phẩm</a>
+            <a href="cau chuyen.html">Giới thiệu</a>
+            <a href="gio hang.html">Giỏ hàng</a>
+            <a href="lien he.html">Liên hệ</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-tagline">Welcome to the evolution</div>
+        <h1>CORE S1</h1>
+        <p>Hệ sinh thái công nghệ đa chiều. Nơi những ý tưởng viễn tưởng trở thành công cụ trong bàn tay bạn. Đẳng cấp không chỉ nằm ở thiết kế, mà còn ở hiệu năng không giới hạn.</p>
+        
+        <div class="cta-group">
+            <a href="san pham.html" class="btn btn-primary">Khám phá sản phẩm</a>
+        </div>
+    </section>
+
+    <section class="stats-bar">
+        <div class="stat-item">
+            <h3>99.9%</h3>
+            <p>Độ chính xác</p>
+        </div>
+        <div class="stat-item">
+            <h3>24/7</h3>
+            <p>Kết nối Neural</p>
+        </div>
+        <div class="stat-item">
+            <h3>ZERO</h3>
+            <p>Độ trễ hệ thống</p>
+        </div>
+    </section>
+
+</body>
+</html>

@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liên Hệ | CYBER•X — Kết Nối Tương Lai</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@200;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --neon: #00f2ff;
+            --dark: #050505;
+            --card-bg: #0f0f0f;
+            --border: rgba(0, 242, 255, 0.1);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            background: var(--dark);
+            color: white;
+            font-family: 'Inter', sans-serif;
+            padding-top: 120px;
+            min-height: 100vh;
+        }
+
+        /* Navigation - Đồng bộ với trang Sản phẩm */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            padding: 30px 60px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(0,0,0,0.9);
+            backdrop-filter: blur(20px);
+            z-index: 1000;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .logo {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1.5rem;
+            letter-spacing: 5px;
+            color: var(--neon);
+            text-decoration: none;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            margin-left: 30px;
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            opacity: 0.6;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover { opacity: 1; color: var(--neon); }
+
+        /* Contact Content */
+        .contact-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 60px 100px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+        }
+
+        .contact-info h1 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 2.5rem;
+            letter-spacing: 10px;
+            margin-bottom: 40px;
+            text-transform: uppercase;
+        }
+
+        .info-item {
+            margin-bottom: 35px;
+            padding-left: 20px;
+            border-left: 2px solid var(--neon);
+        }
+
+        .info-item h4 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 0.8rem;
+            color: var(--neon);
+            letter-spacing: 3px;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        .info-item p {
+            font-size: 1.1rem;
+            font-weight: 200;
+            opacity: 0.9;
+        }
+
+        /* Form */
+        form {
+            background: var(--card-bg);
+            padding: 40px;
+            border: 1px solid #1a1a1a;
+        }
+
+        .input-group {
+            margin-bottom: 25px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 15px;
+            background: #050505;
+            border: 1px solid #222;
+            color: white;
+            font-family: 'Inter', sans-serif;
+            outline: none;
+            transition: 0.3s;
+        }
+
+        input:focus, textarea:focus {
+            border-color: var(--neon);
+            box-shadow: 0 0 15px rgba(0, 242, 255, 0.1);
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 20px;
+            background: transparent;
+            border: 1px solid var(--neon);
+            color: var(--neon);
+            font-family: 'Orbitron', sans-serif;
+            letter-spacing: 5px;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: 0.4s;
+        }
+
+        .submit-btn:hover {
+            background: var(--neon);
+            color: black;
+        }
+
+        @media (max-width: 900px) {
+            .contact-container { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html" class="logo">CYBER•X</a>
+        <div class="nav-links">
+            <a href="index.html">Trang chủ</a>
+            <a href="san pham.html">Sản phẩm</a>
+            <a href="cau chuyen.html">Giới thiệu</a>
+            <a href="gio hang.html">Giỏ hàng</a>
+            <a href="lien he.html" style="color:var(--neon); opacity:1;">Liên hệ</a>
+        </div>
+    </nav>
+
+    <main class="contact-container">
+        <div class="contact-info">
+            <h1>CONTACT</h1>
+            
+            <div class="info-item">
+                <h4>Địa Chỉ</h4>
+                <p>Đường 18, Quận 18, Hà Nội, Việt Nam</p>
+            </div>
+
+            <div class="info-item">
+                <h4>Đường Dây Nóng</h4>
+                <p>0818181818</p>
+            </div>
+
+            <div class="info-item">
+                <h4>Hệ Thống Email</h4>
+                <p>phamthao18@gmail.com</p>
+            </div>
+
+            <div class="info-item">
+                <h4>Giờ Hoạt Động</h4>
+                <p>24/7 Digital Support</p>
+            </div>
+        </div>
+
+        <form onsubmit="event.preventDefault(); alert('TÍN HIỆU ĐÃ ĐƯỢC GỬI THÀNH CÔNG!');">
+            <div class="input-group">
+                <input type="text" placeholder="DANH TÍNH CỦA BẠN" required>
+            </div>
+            <div class="input-group">
+                <input type="email" placeholder="ĐỊA CHỈ EMAIL" required>
+            </div>
+            <div class="input-group">
+                <textarea placeholder="NỘI DUNG YÊU CẦU" rows="5"></textarea>
+            </div>
+            <button type="submit" class="submit-btn">GỬI TÍN HIỆU</button>
+        </form>
+    </main>
+
+</body>
+</html>
